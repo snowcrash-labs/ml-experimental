@@ -65,7 +65,7 @@ def _process_musicgen_large(client) -> list:
         client=client,
         bucket_name="music_dataset_ai_music",
         prefix="music-gen-large/",
-        model_checkpoint="unknown",
+        model_checkpoint="musicgen_large",
         file_extensions=[".mp3", ".wav", ".flac"],
         source_name="MusicGen large",
     )
@@ -77,7 +77,7 @@ def _process_musicgen_small(client) -> list:
         client=client,
         bucket_name="music_dataset_ai_music",
         prefix="music-gen-small/",
-        model_checkpoint="unknown",
+        model_checkpoint="musicgen_small",
         file_extensions=[".mp3", ".wav", ".flac"],
         source_name="MusicGen small",
     )
@@ -89,7 +89,7 @@ def _old_riffusion(client) -> list:
         client=client,
         bucket_name="music_dataset_ai_music",
         prefix="old_riffusion/",
-        model_checkpoint="unknown",
+        model_checkpoint="riffusion_old",
         file_extensions=[".mp3", ".wav", ".flac"],
         source_name="old Riffusion",
     )
@@ -113,7 +113,7 @@ def _process_mureka(client) -> list:
         client=client,
         bucket_name="music_dataset_ai_music",
         prefix="mureka/",
-        model_checkpoint="unknown",
+        model_checkpoint="mureka",
         file_extensions=[".mp3"],
         source_name="Mureka",
     )
@@ -173,7 +173,7 @@ def _process_riffusion_new(client) -> list:
         client=client,
         bucket_name="music-dataset-suno-udio",
         prefix="ai-audio/riffusion_new/",
-        model_checkpoint="unknown",
+        model_checkpoint="riffusion_new",
         file_extensions=[".m4a"],
         source_name="new Riffusion scrape",
     )
@@ -185,7 +185,7 @@ def _process_riffusion_original(client) -> list:
         client=client,
         bucket_name="music-dataset-suno-udio",
         prefix="ai-audio/riffusion/",
-        model_checkpoint="unknown",
+        model_checkpoint="riffusion_old",
         file_extensions=[".mp3"],
         source_name="original Riffusion",
     )
@@ -245,7 +245,7 @@ def _process_diff_rhythm(client) -> list:
         client=client,
         bucket_name="music_dataset_ai_music",
         prefix="DiffRhythm/",
-        model_checkpoint="unknown",
+        model_checkpoint="diff_rhythm",
         file_extensions=[".mp3", ".flac", ".wav"],
         source_name="DiffRhythm",
     )
@@ -532,7 +532,7 @@ def _process_mustango(client) -> list:
         client=client,
         bucket_name="fake-music-caps",
         prefix="FakeMusicCaps/mustango",
-        model_checkpoint="unknown",
+        model_checkpoint="mustango",
         file_extensions=[".wav", ".mp3"],
         source_name="FakeMusicCaps mustango",
     )
@@ -544,7 +544,7 @@ def _process_musicldm(client) -> list:
         client=client,
         bucket_name="fake-music-caps",
         prefix="FakeMusicCaps/musicldm",
-        model_checkpoint="unknown",
+        model_checkpoint="musicldm",
         file_extensions=[".wav", ".mp3"],
         source_name="FakeMusicCaps musicldm",
     )
@@ -556,7 +556,7 @@ def _process_musicgen_medium(client) -> list:
         client=client,
         bucket_name="fake-music-caps",
         prefix="FakeMusicCaps/MusicGen_medium",
-        model_checkpoint="unknown",
+        model_checkpoint="musicgen_medium",
         file_extensions=[".wav", ".mp3"],
         source_name="FakeMusicCaps MusicGen_medium",
     )
@@ -568,7 +568,7 @@ def _process_audioldm2(client) -> list:
         client=client,
         bucket_name="fake-music-caps",
         prefix="FakeMusicCaps/audioldm2",
-        model_checkpoint="unknown",
+        model_checkpoint="audioldm2",
         file_extensions=[".wav", ".mp3"],
         source_name="FakeMusicCaps audioldm2",
     )

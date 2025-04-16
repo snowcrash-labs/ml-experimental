@@ -42,17 +42,16 @@ import random
 # Add project root to Python path
 project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
 sys.path.append(project_root)
-from lib.snowcrash.logging.sclogger_v2 import SnowcrashLoggerBuilder
-from proof_of_human_service.experiments.v6.data_pipeline.metadata.metadata_loaders import (
+from src.data.pipeline.metadata.metadata_loaders import (
     process_misc_scraped_files,
 )
-from proof_of_human_service.experiments.v6.data_pipeline.metadata.special_metadata_loaders import (
+from src.data.pipeline.metadata.special_metadata_loaders import (
     load_and_process_yue_metadata,
     process_batch2_unlisted,
     load_and_process_10k_metadata,
     load_and_process_in_house_metadata,
 )
-from proof_of_human_service.experiments.v6.data_pipeline.metadata.sonics_metadata_loader import (
+from src.data.pipeline.metadata.sonics_metadata_loader import (
     load_and_process_sonics_metadata,
 )
 
@@ -277,14 +276,6 @@ def main():
     logger.info(f"Total samples: {len(df_combined)}")
 
     # Print sample filepaths for specific model checkpoints
-    """
-    logger.info("\nSample filepaths:")
-    for model in ['suno-2', 'udio','human']:
-        logger.info(f"\n{model} samples:")
-        sample_paths = df_combined[df_combined['model-checkpoint'] == model]['filepath'].sample(n=min(8, len(df_combined[df_combined['model-checkpoint'] == model]))).tolist()
-        for path in sample_paths:
-            logger.info(f"  {path}")
-    """
     logger.info(f"Output path: {output_path}")
 
 

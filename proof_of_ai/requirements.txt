@@ -1,5 +1,6 @@
 # --------- pytorch --------- #
 torch>=2.0.0
+torchaudio>=2.0.0,<2.2
 torchvision>=0.15.0
 lightning>=2.0.0
 torchmetrics>=0.11.4
@@ -9,14 +10,37 @@ hydra-core==1.3.2
 hydra-colorlog==1.2.0
 hydra-optuna-sweeper==1.2.0
 
-# --------- loggers --------- #
-# wandb
-# neptune-client
-# mlflow
-# comet-ml
-# aim>=3.16.2  # no lower than 3.16.2, see https://github.com/aimhubio/aim/issues/2550
+# --------- audio processing --------- #
+soundfile>=0.12.0
+librosa>=0.10.0
+pydub
+dora-search
+einops
+julius>=0.2.3
+lameenc>=1.2
 
-# --------- others --------- #
+# --------- service infrastructure --------- #
+redis>=4.5.0
+python-dotenv>=1.0.0
+peewee>=3.17.0
+moviepy==2.1.2
+psycopg2-binary
+
+# --------- cloud APIs --------- #
+google-api-core>=2.24.0
+google-cloud-storage>=2.10.0
+
+# --------- monitoring and logging --------- #
+wandb
+
+# --------- data processing --------- #
+pandas
+webdataset
+pyyaml
+tqdm
+numpy==1.25.0
+
+# --------- project setup --------- #
 rootutils       # standardizing the project root setup
 pre-commit      # hooks for applying linters on commit
 rich            # beautiful text formatting in terminal
