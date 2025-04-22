@@ -17,16 +17,16 @@ import argparse
 
 import torch, torchaudio
 import webdataset as wds
-from proof_of_human_service.experiments.v6.data_pipeline.utils import (
+from proof_of_ai.src.data.pipeline.utils import (
     log_progress,
 )
-from proof_of_human_service.experiments.v6.data_pipeline.data_augmentation import compression_simulation_augmentation
+from proof_of_ai.src.data.pipeline.data_augmentation import compression_simulation_augmentation
 import pandas as pd
-from proof_of_human_service.experiments.v6.config_and_norm import (
+from proof_of_ai.archive.config_and_norm_old import (
     normalize_model_type,
     samples_per_shard,
 )
-from proof_of_human_service.experiments.v6.data_pipeline.featurizer import (
+from proof_of_ai.src.data.pipeline.featurizer import (
     extract_features,
 )
 

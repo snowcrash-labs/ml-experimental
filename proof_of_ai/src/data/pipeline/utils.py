@@ -11,17 +11,10 @@ import sys
 project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
 sys.path.append(project_root)
 import glob
-from lib.snowcrash.logging.sclogger_v2 import SnowcrashLoggerBuilder
+
 import time
 
-logger = (
-    SnowcrashLoggerBuilder()
-    .with_level(logging.INFO)
-    .with_datadog()
-    .with_file_by_size()
-    .with_stdout()
-    .build("ai_detect_service.experiments." + __name__)
-)
+logger = logging.getLogger(__name__)
 
 
 def log_progress(

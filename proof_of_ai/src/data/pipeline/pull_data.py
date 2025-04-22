@@ -19,7 +19,6 @@ import multiprocessing as mp
 import concurrent.futures
 import pandas as pd
 from google.cloud import storage
-from lib.snowcrash.logging.sclogger_v2 import SnowcrashLoggerBuilder
 import torchaudio
 from urllib.parse import unquote
 import time
@@ -27,21 +26,14 @@ import random
 import multiprocessing as mp
 import tempfile
 import subprocess
-from proof_of_human_service.experiments.v6.data_pipeline.utils import (
+from proof_of_ai.src.data.pipeline.utils import (
     log_progress,
     count_files,
 )
 
 os.environ["TORCHAUDIO_BACKEND"] = "soundfile"
 
-logger = (
-    SnowcrashLoggerBuilder()
-    .with_level(logging.INFO)
-    .with_datadog()
-    .with_file_by_size()
-    .with_stdout()
-    .build("ai_detect_service.experiments." + __name__)
-)
+logger = logging.getLogger(__name__)
 
 
 def download_blob(blob, local_dir, destination_filename=None):

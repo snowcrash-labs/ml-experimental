@@ -10,7 +10,7 @@ import logging
 logger = logging.getLogger("create_webdataset")
 logger.setLevel(logging.INFO)
 
-from proof_of_human_service.experiments.v6.config_and_norm import (
+from proof_of_ai.archive.config_and_norm_old import (
     target_sr,
     FINE_TEMPORAL_HOP,
     STANDARD_HOP,
